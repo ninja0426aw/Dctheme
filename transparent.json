@@ -1,6 +1,6 @@
 {
-  "name": "Rei Dark Blue Translucent",
-  "description": "Translucent DM sidebar, channel list, and chat view with custom wallpaper",
+  "name": "Rei Full Glass V2+V3",
+  "description": "Expanded translucent tokens for headers, input bars, and sidebars",
   "authors": [
     {
       "name": "ninja_0426aw",
@@ -8,25 +8,42 @@
     }
   ],
   "semanticColors": {
-    "BACKGROUND_PRIMARY": ["#00000033", "#00000033"],
-    "BACKGROUND_SECONDARY": ["#050d1a4d", "#050d1a4d"],
-    "BACKGROUND_SECONDARY_ALT": ["#050d1a59", "#050d1a59"],
-    "BACKGROUND_TERTIARY": ["#050d1a3d", "#050d1a3d"],
-    "BACKGROUND_MOBILE_PRIMARY": ["#00000033", "#00000033"],
-    "BACKGROUND_MOBILE_SECONDARY": ["#050d1a4d", "#050d1a4d"],
-    "CHAT_BACKGROUND": ["#00000026", "#00000026"],
-    "CARD_PRIMARY_BG": ["#07132659", "#07132659"],
-    "CARD_SECONDARY_BG": ["#050d1a40", "#050d1a40"]
+    "BACKGROUND_PRIMARY": ["#00000000", "#00000000"],
+    "BACKGROUND_SECONDARY": ["#050d1a33", "#050d1a33"],
+    "BACKGROUND_SECONDARY_ALT": ["#050d1a26", "#050d1a26"],
+    "BACKGROUND_TERTIARY": ["#050d1a26", "#050d1a26"],
+    "BACKGROUND_FLOATING": ["#050d1a66", "#050d1a66"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#00000000", "#00000000"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#050d1a33", "#050d1a33"],
+    "BG_BASE_PRIMARY": ["#00000000", "#00000000"],
+    "BG_BASE_SECONDARY": ["#050d1a33", "#050d1a33"],
+    "BG_BASE_TERTIARY": ["#050d1a26", "#050d1a26"],
+    "BG_SURFACE_RAISED": ["#050d1a40", "#050d1a40"],
+    "BG_SURFACE_OVERLAY": ["#050d1a66", "#050d1a66"],
+    "CHAT_BACKGROUND": ["#00000000", "#00000000"],
+    "CHAT_INPUT_CONTAINER_BACKGROUND": ["#050d1a4d", "#050d1a4d"],
+    "CHANNELTEXTAREA_BACKGROUND": ["#050d1a4d", "#050d1a4d"],
+    "CARD_PRIMARY_BG": ["#050d1a40", "#050d1a40"],
+    "CARD_SECONDARY_BG": ["#050d1a33", "#050d1a33"],
+    "HEADER_PRIMARY": ["#eef6ff", "#eef6ff"],
+    "HEADER_SECONDARY": ["#a8c3e6", "#a8c3e6"],
+    "TEXT_NORMAL": ["#f0f6ff", "#f0f6ff"],
+    "TEXT_MUTED": ["#8ca7c9", "#8ca7c9"],
+    "INTERACTIVE_ACTIVE": ["#ffffff", "#ffffff"],
+    "INTERACTIVE_NORMAL": ["#a8c3e6", "#a8c3e6"],
+    "CHANNEL_ICON": ["#7fa6d6", "#7fa6d6"]
   },
   "rawColors": {
-    "PRIMARY_600": "#00000033",
-    "PRIMARY_630": "#050d1a4d",
-    "PRIMARY_660": "#050d1a59",
-    "PRIMARY_700": "#050d1a3d"
+    "PRIMARY_600": "#00000000",
+    "PRIMARY_630": "#050d1a33",
+    "PRIMARY_660": "#050d1a26",
+    "PRIMARY_700": "#050d1a26",
+    "PRIMARY_800": "#050d1a40",
+    "BRAND_500": "#38bdf8"
   },
   "background": {
     "url": "https://raw.githubusercontent.com/ninja0426aw/Dctheme/main/5e6b6c9f0a111f232c6cc7b37a67d266.jpg",
-    "alpha": 0.55,
+    "alpha": 0.65,
     "blur": 0
   },
   "spec": 2
