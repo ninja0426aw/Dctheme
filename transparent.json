@@ -1,6 +1,6 @@
 {
-  "name": "Rei Dark Blue Glass",
-  "description": "Dark blue aesthetic with transparent DM and channel sidebars",
+  "name": "Rei Dark Blue Translucent",
+  "description": "Translucent DM sidebar, channel list, and chat view with custom wallpaper",
   "authors": [
     {
       "name": "ninja_0426aw",
@@ -8,25 +8,25 @@
     }
   ],
   "semanticColors": {
-    "BACKGROUND_PRIMARY": ["#00000000", "#00000000"],
-    "BACKGROUND_SECONDARY": ["#050d1a38", "#050d1a38"],
-    "BACKGROUND_SECONDARY_ALT": ["#050d1a45", "#050d1a45"],
-    "BACKGROUND_TERTIARY": ["#050d1a2e", "#050d1a2e"],
-    "BACKGROUND_MOBILE_PRIMARY": ["#00000000", "#00000000"],
-    "BACKGROUND_MOBILE_SECONDARY": ["#050d1a38", "#050d1a38"],
-    "CHAT_BACKGROUND": ["#00000000", "#00000000"],
-    "CARD_PRIMARY_BG": ["#0713264d", "#0713264d"],
-    "CARD_SECONDARY_BG": ["#050d1a38", "#050d1a38"]
+    "BACKGROUND_PRIMARY": ["#00000033", "#00000033"],
+    "BACKGROUND_SECONDARY": ["#050d1a4d", "#050d1a4d"],
+    "BACKGROUND_SECONDARY_ALT": ["#050d1a59", "#050d1a59"],
+    "BACKGROUND_TERTIARY": ["#050d1a3d", "#050d1a3d"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#00000033", "#00000033"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#050d1a4d", "#050d1a4d"],
+    "CHAT_BACKGROUND": ["#00000026", "#00000026"],
+    "CARD_PRIMARY_BG": ["#07132659", "#07132659"],
+    "CARD_SECONDARY_BG": ["#050d1a40", "#050d1a40"]
   },
   "rawColors": {
-    "PRIMARY_600": "#00000000",
-    "PRIMARY_630": "#050d1a38",
-    "PRIMARY_660": "#050d1a45",
-    "PRIMARY_700": "#050d1a2e"
+    "PRIMARY_600": "#00000033",
+    "PRIMARY_630": "#050d1a4d",
+    "PRIMARY_660": "#050d1a59",
+    "PRIMARY_700": "#050d1a3d"
   },
   "background": {
-    "url": "https://raw.githubusercontent.com/ninja0426aw/Lightblu-revengetheme/main/rei-dark-blue.jpg",
-    "alpha": 0.45,
+    "url": "https://raw.githubusercontent.com/ninja0426aw/Lightblu-revengetheme/main/5e6b6c9f0a111f232c6cc7b37a67d266.jpg",
+    "alpha": 0.55,
     "blur": 0
   },
   "spec": 2
