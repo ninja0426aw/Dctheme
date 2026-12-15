@@ -1,0 +1,33 @@
+{
+  "name": "Rei Dark Blue Glass",
+  "description": "Dark blue aesthetic with transparent DM and channel sidebars",
+  "authors": [
+    {
+      "name": "ninja_0426aw",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#00000000", "#00000000"],
+    "BACKGROUND_SECONDARY": ["#050d1a38", "#050d1a38"],
+    "BACKGROUND_SECONDARY_ALT": ["#050d1a45", "#050d1a45"],
+    "BACKGROUND_TERTIARY": ["#050d1a2e", "#050d1a2e"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#00000000", "#00000000"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#050d1a38", "#050d1a38"],
+    "CHAT_BACKGROUND": ["#00000000", "#00000000"],
+    "CARD_PRIMARY_BG": ["#0713264d", "#0713264d"],
+    "CARD_SECONDARY_BG": ["#050d1a38", "#050d1a38"]
+  },
+  "rawColors": {
+    "PRIMARY_600": "#00000000",
+    "PRIMARY_630": "#050d1a38",
+    "PRIMARY_660": "#050d1a45",
+    "PRIMARY_700": "#050d1a2e"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/ninja0426aw/Lightblu-revengetheme/main/rei-dark-blue.jpg",
+    "alpha": 0.45,
+    "blur": 0
+  },
+  "spec": 2
+}
